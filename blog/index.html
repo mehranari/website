@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Health Blog | BrightSmile Dental</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .blog-header {
+            padding: 80px 0 40px;
+            text-align: center;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .blog-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 220px;
+            background: #eee;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 30px;
+        }
+
+        .blog-tag {
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .blog-content h3 {
+            margin: 15px 0;
+            font-size: 1.4rem;
+        }
+
+        .blog-content p {
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="../" class="logo">Bright<span class="text-purple">Smile</span></a>
+            <div class="nav-links">
+                <a href="../">Home</a>
+                <a href="../about/">About</a>
+                <a href="../services/">Services</a>
+                <a href="./">Blog</a>
+                <a href="../contact/" class="btn btn-primary" style="padding: 8px 20px; color: white;">Book Now</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <header class="blog-header">
+        <div class="container">
+            <h1 class="reveal">Dental Health Blog</h1>
+            <p class="reveal" style="color: var(--gray);">Tips, news, and advice for a healthier smile.</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="blog-grid">
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80"
+                    alt="Oral Hygiene Tips" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Oral Health</span>
+                    <a href="5-tips-for-whiter-teeth/">
+                        <h3>5 Simple Tips for Whiter Teeth at Home</h3>
+                    </a>
+                    <p>Discover easy habits and natural ways to keep your smile bright and pearly white between visits.
+                    </p>
+                    <a href="5-tips-for-whiter-teeth/" class="text-purple" style="font-weight: 600;">Read More
+                        &rarr;</a>
+                </div>
+            </div>
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80"
+                    alt="Dental Anxiety" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Patient Care</span>
+                    <a href="overcoming-dental-anxiety/">
+                        <h3>Overcoming Dental Anxiety: A Guide</h3>
+                    </a>
+                    <p>Fear of the dentist is common, but it shouldn't stop you from getting care. Here's how we help
+                        you relax.</p>
+                    <a href="overcoming-dental-anxiety/" class="text-purple" style="font-weight: 600;">Read More
+                        &rarr;</a>
+                </div>
+            </div>
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1468493858157-0da44aaf1d13?auto=format&fit=crop&w=600&q=80"
+                    alt="Children's Dentistry" class="blog-img">
+                <div class="blog-content">
+                    <span class="blog-tag">Pediatrics</span>
+                    <a href="first-dental-visit-guide/">
+                        <h3>Preparing Your Child for Their First Visit</h3>
+                    </a>
+                    <p>Make the first dental appointment a positive experience for your little one with these helpful
+                        tips.</p>
+                    <a href="first-dental-visit-guide/" class="text-purple" style="font-weight: 600;">Read More
+                        &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">BrightSmile</div>
+                    <p style="color: var(--gray);">Providing modern, compassionate dental care for the whole family
+                        since 2010.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../">Home</a></li>
+                        <li><a href="../about/">About Us</a></li>
+                        <li><a href="../services/">Services</a></li>
+                        <li><a href="./">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>(555) 123-4567</li>
+                        <li>hello@brightsmile.com</li>
+                        <li>123 Dental Plaza, NY</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 BrightSmile Dental. All rights reserved.</div>
+        </div>
+    </footer>
+    <script src="../main.js"></script>
+</body>
+
+</html>

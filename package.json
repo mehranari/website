@@ -1,0 +1,12 @@
+{
+    "name": "dentist-website",
+    "version": "1.0.0",
+    "description": "Modern Dentist Website",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx browser-sync start --server --files \"**/*.html, **/*.css, **/*.js\" --no-notify"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}

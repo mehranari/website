@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | BrightSmile Dental</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .about-hero {
+            background: var(--primary);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .about-hero h1 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .team-img {
+            height: 300px;
+            background: #eee;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .team-info {
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="../" class="logo">Bright<span class="text-purple">Smile</span></a>
+            <div class="nav-links">
+                <a href="../">Home</a>
+                <a href="./">About</a>
+                <a href="../services/">Services</a>
+                <a href="../blog/">Blog</a>
+                <a href="../contact/" class="btn btn-primary" style="padding: 8px 20px; color: white;">Book Now</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <header class="about-hero">
+        <div class="container">
+            <h1>Our Mission & Community</h1>
+            <p>At BrightSmile, we believe everyone deserves a healthy, radiant smile that boosts their confidence.</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div class="reveal">
+                <h2>Our Story</h2>
+                <p style="margin: 20px 0;">Founded in 2010 by Dr. Sarah Mitchell, BrightSmile Dental started with a
+                    single chair and a vision for a different kind of dental experience—one where patients feel truly at
+                    home.</p>
+                <p>Today, we represent the gold standard in dental care, utilizing the latest 3D imaging and laser
+                    technology, while maintaining that same personal touch that started it all.</p>
+            </div>
+            <div class="reveal" style="background: var(--primary-light); padding: 40px; border-radius: 20px;">
+                <h3 class="text-purple">Our Core Values</h3>
+                <ul style="margin-top: 20px;">
+                    <li style="margin-bottom: 15px;"><strong>Patient First:</strong> Your comfort and needs are our top
+                        priority.</li>
+                    <li style="margin-bottom: 15px;"><strong>Clinical Excellence:</strong> We never stop learning or
+                        improving.</li>
+                    <li><strong>Transparency:</strong> Clear communication about treatments and costs.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--light);">
+        <div class="container">
+            <h2 style="text-align: center;" class="reveal">Meet our Care Team</h2>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71f153678f?auto=format&fit=crop&w=400&q=80"
+                        alt="Dr. Mitchell" class="team-img">
+                    <div class="team-info">
+                        <h3>Dr. Sarah Mitchell</h3>
+                        <p class="text-purple">Principal Dentist</p>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-img" style="display: flex; align-items: center; justify-content: center;">[Dr.
+                        James Image]</div>
+                    <div class="team-info">
+                        <h3>Dr. James Wilson</h3>
+                        <p class="text-purple">Orthodontist</p>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-img" style="display: flex; align-items: center; justify-content: center;">[Emily
+                        Image]</div>
+                    <div class="team-info">
+                        <h3>Emily Davis</h3>
+                        <p class="text-purple">Hygienist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">BrightSmile</div>
+                    <p style="color: var(--gray);">Providing modern, compassionate dental care for the whole family
+                        since 2010.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../">Home</a></li>
+                        <li><a href="./">About Us</a></li>
+                        <li><a href="../services/">Services</a></li>
+                        <li><a href="../blog/">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>(555) 123-4567</li>
+                        <li>hello@brightsmile.com</li>
+                        <li>123 Dental Plaza, NY</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 BrightSmile Dental. All rights reserved.</div>
+        </div>
+    </footer>
+    <script src="../main.js"></script>
+</body>
+
+</html>

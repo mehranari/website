@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightSmile Dental | Modern Family Dentistry</title>
+    <meta name="description"
+        content="BrightSmile Dental provides expert dental care with the latest technology in a purple-themed modern environment. Book your appointment today.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Home Specific Styles */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-light) 0%, #ffffff 100%);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Profile Section */
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            border: 8px solid var(--white);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: var(--white);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            padding: 30px;
+            background: var(--light);
+            border-radius: 20px;
+            border-left: 5px solid var(--primary);
+        }
+
+        /* Experience */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: var(--primary);
+        }
+
+        /* FAQ */
+        .faq-item {
+            margin-bottom: 15px;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: 0 20px 20px;
+            color: var(--gray);
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+
+            .hero-content,
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="./" class="logo">Bright<span class="text-purple">Smile</span></a>
+            <div class="nav-links">
+                <a href="./">Home</a>
+                <a href="about/">About</a>
+                <a href="services/">Services</a>
+                <a href="blog/">Blog</a>
+                <a href="contact/" class="btn btn-primary" style="padding: 8px 20px; color: white;">Book Now</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Your Journey to a <span class="text-purple">Perfect Smile</span> Starts Here</h1>
+                    <p>Experience world-class dental care with a gentle touch. We use state-of-the-art technology to
+                        ensure your comfort and results.</p>
+                    <div class="hero-btns">
+                        <a href="contact/" class="btn btn-primary">Book Consultation</a>
+                        <a href="services/" class="btn btn-outline" style="margin-left: 10px;">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80"
+                        alt="Modern Dental Clinic">
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctor Profile -->
+        <section id="doctor" class="container">
+            <div class="profile-grid">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71f153678f?auto=format&fit=crop&w=800&q=80"
+                    alt="Dr. Sarah Mitchell" class="profile-img reveal">
+                <div class="profile-info reveal">
+                    <h4 class="text-purple">Expert Dentist</h4>
+                    <h2>Meet Dr. Sarah Mitchell</h2>
+                    <p style="margin: 20px 0; font-size: 1.1rem; color: var(--gray);">With over 15 years of experience
+                        in cosmetic and restorative dentistry, Dr. Mitchell is dedicated to providing personalized care
+                        to every patient. Her approach combines clinical excellence with a compassionate touch.</p>
+                    <ul style="margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="text-purple">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Board Certified Dentist
+                        </li>
+                        <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="text-purple">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Harvard Dental School Alumni
+                        </li>
+                    </ul>
+                    <a href="about/" class="btn btn-outline">Read Full Bio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Experience -->
+        <section style="background: var(--primary-light);">
+            <div class="container stats-grid reveal">
+                <div class="stat-item">
+                    <h3>15+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5k+</h3>
+                    <p>Happy Patients</p>
+                </div>
+                <div class="stat-item">
+                    <h3>20+</h3>
+                    <p>Specialist Awards</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Patient Satisfaction</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 50px;">
+                    <h2 class="reveal">What Our Patients Say</h2>
+                    <p class="reveal" style="color: var(--gray);">We take pride in our service and our patients' smiles.
+                    </p>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card reveal">
+                        <p style="margin-bottom: 20px;">"The best dental experience I've ever had. Dr. Mitchell and her
+                            team are incredible. The clinic is so modern and clean!"</p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="width: 50px; height: 50px; background: #ddd; border-radius: 50%;"></div>
+                            <div>
+                                <strong>John Doe</strong><br>
+                                <span style="font-size: 0.8rem; color: var(--gray);">Patient for 3 years</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <p style="margin-bottom: 20px;">"I was always nervous about dentists, but BrightSmile made me
+                            feel at ease from the moment I walked in. Highly recommend!"</p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="width: 50px; height: 50px; background: #ddd; border-radius: 50%;"></div>
+                            <div>
+                                <strong>Jane Smith</strong><br>
+                                <span style="font-size: 0.8rem; color: var(--gray);">Cosmetic Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <p style="margin-bottom: 20px;">"Their orthodontic treatment changed my life. Now I can't stop
+                            smiling. Thank you so much for the amazing care."</p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="width: 50px; height: 50px; background: #ddd; border-radius: 50%;"></div>
+                            <div>
+                                <strong>Mike Johnson</strong><br>
+                                <span style="font-size: 0.8rem; color: var(--gray);">Patient for 1 year</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Time -->
+        <section style="background: var(--light);">
+            <div class="container reveal">
+                <div class="profile-grid">
+                    <div>
+                        <h2>Visit Our Clinic</h2>
+                        <p style="margin: 20px 0; color: var(--gray);">We are located in the heart of the city with easy
+                            parking and access.</p>
+                        <div style="margin-bottom: 30px;">
+                            <div style="display: flex; gap: 15px; margin-bottom: 15px;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" class="text-purple">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <div>
+                                    <strong>Location</strong><br>
+                                    123 Dental Plaza, Health Avenue, NY 10001
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 15px;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" class="text-purple">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <div>
+                                    <strong>Opening Hours</strong><br>
+                                    Mon - Fri: 9:00 AM - 6:00 PM<br>
+                                    Sat: 10:00 AM - 2:00 PM
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-primary">Get Directions</a>
+                    </div>
+                    <div
+                        style="height: 400px; background: #eee; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #999;">
+                        Map Placeholder
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 style="text-align: center; margin-bottom: 40px;" class="reveal">Frequently Asked Questions</h2>
+                <div class="faq-container reveal">
+                    <div class="faq-item">
+                        <div class="faq-question">What should I expect at my first visit? <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></div>
+                        <div class="faq-answer">Your first visit includes a comprehensive exam, digital X-rays if
+                            needed, and a cleaning. Dr. Mitchell will discuss your dental history and any concerns.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Do you accept dental insurance? <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></div>
+                        <div class="faq-answer">Yes, we accept most major dental insurance providers. Our staff can help
+                            you verify your coverage before your appointment.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How often should I come for a check-up? <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></div>
+                        <div class="faq-answer">We generally recommend a check-up and professional cleaning every six
+                            months to maintain optimal oral health.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">BrightSmile</div>
+                    <p style="color: var(--gray);">Providing modern, compassionate dental care for the whole family
+                        since 2010.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about/">About Us</a></li>
+                        <li><a href="services/">Services</a></li>
+                        <li><a href="blog/">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>(555) 123-4567</li>
+                        <li>hello@brightsmile.com</li>
+                        <li>123 Dental Plaza, NY</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 BrightSmile Dental. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Simple Accordion for FAQ
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
